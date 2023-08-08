@@ -39,7 +39,7 @@ Welcome to the hotsix-project wiki!
 
 ### 컨벤션
 #### Pull Request title 컨벤션
-- [Feat] 새로운 기능 추가
+- [Feature] 새로운 기능 추가
 - [Fix] 버그 수정
 - [Docs] 문서 수정
 <br><br>
