@@ -34,7 +34,7 @@ Welcome to the hotsix-project wiki!
 <br><br>
 
 ### 머지 전략
-	- 2명 승인 시 머지 되도록 전략 설정
+	- 작성자 외에 1명이 승인 시 머지 되도록 전략 설정
 <br><br>
 
 ### 컨벤션
