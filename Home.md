@@ -20,7 +20,7 @@ Welcome to the hotsix-project wiki!
 <br>
 
 #### 병합 순서
-  - 기능 단위 별 브랜치 — 병합 → 디벨롭 브랜치 — 최종병합 → 메인 브랜치
+  - 이슈 작성 -> 기능 단위 별 브랜치 — 병합 → 디벨롭 브랜치 — 최종병합 → 메인 브랜치
 	- dev에서 branch 생성 후 기능 구현 -> dev에 PR 요청 후 merge
 	- dev에 merge 완료되면 각자 branch 삭제하기
 	- merge 완료된 dev pull해서 새로운 branch 생성 후 추가 기능 구현
